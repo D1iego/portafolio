@@ -95,7 +95,6 @@ function Projects() {
       name: 'Volta', image: 'volta.jpg', tools: ['Next.js', 'TypeScript', 'Zustand'],
       description: tr('Construí el recorrido de compra de una tienda de tecnología, desde buscar un producto en el catálogo hasta revisar el carrito y completar un pedido de prueba.', 'I built the shopping experience for an electronics store, from searching the catalog to reviewing the cart and placing a demo order.'),
       demo: 'https://volta-two-gamma.vercel.app/', repo: 'https://github.com/D1iego/volta',
-      review: 'https://github.com/D1iego/volta/pull/1'
     },
     {
       name: 'RetroJump', image: 'retrojump.jpg', tools: ['Unity', 'C#', 'WebGL'],
@@ -115,7 +114,6 @@ function Projects() {
           <div className="project-links">
             <a href={project.demo}>{project.name === 'RetroJump' ? tr('Jugar', 'Play') : tr('Abrir app', 'Open app')} ↗</a>
             <a href={project.repo}>{tr('Código', 'Source')}</a>
-            {project.review && <a href={project.review}>Pull request</a>}
           </div>
         </div>
       </article>
