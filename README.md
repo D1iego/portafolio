@@ -1,4 +1,4 @@
-# Diego Malasquez · Portafolio frontend
+# Diego Malásquez · Portafolio frontend
 
 Portafolio bilingüe en React, TypeScript y Vite con FlowTask, Volta y RetroJump, experiencia profesional y CV descargable.
 
