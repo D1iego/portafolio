@@ -1,1 +1,45 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Diego Malasquez, desarrollador frontend en Lima. Proyectos con React, Next.js y TypeScript, experiencia en comercio electrónico y código en GitHub."><meta name="theme-color" content="#07151d"><link rel="icon" type="image/svg+xml" href="./dm.svg"><title>Diego Malasquez | Desarrollador frontend</title><script>try{document.documentElement.dataset.theme=localStorage.getItem('portfolio-theme')||'dark'}catch{}</script></head><body><div id="root"></div><script type="module" src="./main.tsx"></script></body></html>
+<!doctype html>
+<html lang="{{lang}}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{{title}}</title>
+    <meta name="description" content="{{description}}" />
+    <meta name="author" content="Diego Malasquez" />
+    <meta name="theme-color" content="#07151d" />
+    <link rel="icon" type="image/svg+xml" href="./dm.svg" />
+    <link rel="canonical" href="{{url}}" />
+    <link rel="alternate" hreflang="es" href="{{site}}" />
+    <link rel="alternate" hreflang="en" href="{{site}}?lang=en" />
+    <link rel="alternate" hreflang="x-default" href="{{site}}" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Diego Malasquez" />
+    <meta property="og:title" content="{{title}}" />
+    <meta property="og:description" content="{{description}}" />
+    <meta property="og:url" content="{{url}}" />
+    <meta property="og:locale" content="{{locale}}" />
+    <meta property="og:locale:alternate" content="{{alternate}}" />
+    <meta property="og:image" content="{{image}}" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="{{alt}}" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{title}}" />
+    <meta name="twitter:description" content="{{description}}" />
+    <meta name="twitter:image" content="{{image}}" />
+    <meta name="twitter:image:alt" content="{{alt}}" />
+
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('portfolio-theme') || 'dark'
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./main.tsx"></script>
+  </body>
+</html>

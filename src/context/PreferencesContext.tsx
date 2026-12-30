@@ -1,4 +1,5 @@
 import { useState, useEffect, createContext, useContext, type ReactNode } from 'react'
+import { updateMetadata } from '../data/seo'
 
 export type Preferences = {
   en: boolean
@@ -52,9 +53,9 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const lang = en ? 'en' : 'es'
-    document.documentElement.lang = lang
-    document.title = 'Diego Malasquez | ' + (en ? 'Frontend developer' : 'Desarrollador frontend')
+    updateMetadata(lang)
     const url = new URL(location.href)
+    if (url.pathname === '/en.html') url.pathname = '/'
     if (en || url.searchParams.has('lang')) url.searchParams.set('lang', lang)
     if (url.href !== location.href) history.replaceState(history.state, '', url)
   }, [en])
