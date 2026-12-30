@@ -39,11 +39,3 @@ Ejecuta `npm run build` para comprobar los tipos y generar el sitio en `dist/`.
 
 
 
-## SEO y tarjetas sociales
-
-Vite usa `index.html` y `src/data/seo.ts` para generar HTML con metadatos en español e inglés.
-En producción, `vercel.json` sirve `dist/en.html` cuando la URL incluye `?lang=en`.
-Para probar ambas páginas tras compilar, ejecuta `npx vite preview` y abre `/` y `/?lang=en`.
-
-Las tarjetas de 1200 × 630 están en `public/card-es.png` y `public/card-en.png`.
-Si cambia el dominio, actualiza `site` en `src/data/seo.ts`, `public/robots.txt`, `public/sitemap.xml` y la URL de la demo.
