@@ -12,6 +12,8 @@ export function Projects() {
             <div className="overflow-hidden">
               <img
                 src={'./' + project.image}
+                srcSet={project.srcSet}
+                sizes="(max-width: 760px) 89vw, (max-width: 1337px) calc(44.5vw - 10px), 585px"
                 loading="lazy"
                 alt={tr('Captura de ', 'Screenshot of ') + project.name}
               />

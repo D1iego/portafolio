@@ -4,6 +4,7 @@ export function getProjects(tr: Preferences['tr']) {
     {
       name: 'FlowTask',
       image: 'flowtask.jpg',
+      srcSet: './flowtask-768.webp 768w, ./flowtask.jpg 1600w',
       tools: ['React', 'TypeScript', 'Supabase'],
       description: tr(
         'Organicé las tareas en un tablero Kanban y un calendario para que se pueda ver tanto el estado del trabajo como las próximas entregas.',
@@ -15,6 +16,7 @@ export function getProjects(tr: Preferences['tr']) {
     {
       name: 'Volta',
       image: 'volta.jpg',
+      srcSet: './volta-768.webp 768w, ./volta.jpg 1390w',
       tools: ['Next.js', 'TypeScript', 'Zustand'],
       description: tr(
         'Construí el recorrido de compra de una tienda de tecnología, desde buscar un producto en el catálogo hasta revisar el carrito y completar un pedido de prueba.',
@@ -26,6 +28,7 @@ export function getProjects(tr: Preferences['tr']) {
     {
       name: 'RetroJump',
       image: 'retrojump.jpg',
+      srcSet: './retrojump-768.webp 768w, ./retrojump.jpg 1280w',
       tools: ['Unity', 'C#', 'WebGL'],
       description: tr(
         'En este juego de plataformas grupal programé el movimiento, el doble salto y los disparos. También implementé los enemigos, la salud del personaje y el paso entre niveles.',
